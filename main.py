@@ -1,8 +1,6 @@
-a=int(input())
-b=int(input())
-c=int(input())
-d=int(input())
-if (a<=c) and (b<=d) or (a<=d) :
-    print("входит")
-else:
-    print("не входит")
+grades=input("grades: ").split()
+grades=list(map(str,grades))
+if grades.count("2")> 1 :
+    print("Отчислен")
+else :
+    print("Учится")
